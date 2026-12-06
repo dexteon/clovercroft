@@ -1,0 +1,13 @@
+# Clovercroft
+
+> Clovercroft is a free, cozy 3D logic puzzle game that runs in any web browser, on a phone or a computer. No download and no sign-up.
+
+Each level is a tiny low-poly island with a few villagers. Every villager has one wish, such as a cottage next to the pond, a tree for shade, or a porch that faces the sunset. You place cottages, trees, paths and other tiles from a tray so that every wish comes true at the same time. A level is solved when every villager card is happy.
+
+- Play: https://clovercroft.cyberautomations.com/
+- Worlds: Clover Meadow, Brookside Bend, Maple Heights, Frost Hollow and Saltwind Cove, with new levels added over time.
+- Help: shows where the selected tile can still go. Hint: places one tile for you.
+- Saves: optional, with a username and a PIN, to keep playing on another device.
+- Price: free. Built with React, three.js and Vite. Sounds are made in the browser.
+- Source code: https://github.com/dexteon/clovercroft
+- Made by CyberAutomations: https://cyberautomations.com

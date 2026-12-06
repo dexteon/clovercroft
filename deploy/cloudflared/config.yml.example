@@ -1,0 +1,7 @@
+# Copy to config.yml with the real tunnel id. Credentials go in credentials.json (never commit).
+tunnel: <TUNNEL_ID>
+credentials-file: /etc/cloudflared/credentials.json
+ingress:
+  - hostname: clovercroft.cyberautomations.com
+    service: http://site:8080
+  - service: http_status:404

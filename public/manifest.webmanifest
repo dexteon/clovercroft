@@ -1,0 +1,17 @@
+{
+  "name": "Clovercroft: A Cozy Island Puzzle",
+  "short_name": "Clovercroft",
+  "description": "A cozy 3D island logic puzzle. Place tiles so every villager is happy.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#cfe8ff",
+  "theme_color": "#cfe8ff",
+  "categories": ["games", "puzzle"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

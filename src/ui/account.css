@@ -1,0 +1,136 @@
+.acct {
+  width: 100%;
+  max-width: 300px;
+  box-sizing: border-box;
+  font-family: var(--font-body);
+  color: var(--ink-soft);
+}
+
+.acct-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 14px;
+  font: 800 14px var(--font-body);
+  color: var(--ink-soft);
+  cursor: pointer;
+  background: rgba(212, 163, 115, 0.16);
+  border: 2px dashed var(--wood);
+  border-radius: 14px;
+}
+.acct-toggle:hover {
+  background: rgba(212, 163, 115, 0.28);
+}
+
+.acct-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  background: rgba(212, 163, 115, 0.16);
+  border-radius: 14px;
+}
+.acct-head {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font: 500 15px var(--font-head);
+  color: var(--ink);
+}
+.acct-form input {
+  width: 100%;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 10px 14px;
+  font: 700 16px var(--font-body);
+  text-align: center;
+  color: var(--ink);
+  background: #fff;
+  border: 2px solid var(--wood);
+  border-radius: 14px;
+  box-shadow: inset 0 2px 4px rgba(90, 60, 30, 0.12);
+  user-select: text;
+}
+.acct-form input::placeholder {
+  color: var(--pending);
+}
+.acct-buttons {
+  display: flex;
+  gap: 8px;
+}
+.acct-btn {
+  flex: 1;
+  min-height: 44px;
+  padding: 8px 12px;
+  font-size: 16px;
+}
+.acct-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.acct-msg {
+  min-height: 18px;
+  font-weight: 700;
+  font-size: 13px;
+  color: #b4532a;
+}
+.acct-note {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.35;
+}
+
+.acct-in {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 10px;
+  font-size: 14px;
+}
+.acct-who {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.acct-who strong {
+  color: var(--ink);
+}
+.acct-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  font-weight: 800;
+  font-size: 12px;
+  color: var(--ink-soft);
+  background: #fff;
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 2px rgba(212, 163, 115, 0.45);
+}
+.acct-chip-saved {
+  color: #2f7a4d;
+}
+.acct-chip-offline {
+  color: #b4532a;
+}
+.acct-link {
+  min-height: 40px;
+  padding: 0 8px;
+  font: 800 13px var(--font-body);
+  color: var(--ink-soft);
+  text-decoration: underline;
+  cursor: pointer;
+  background: none;
+  border: 0;
+}
+.acct-spin {
+  animation: acct-spin 1s linear infinite;
+}
+@keyframes acct-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

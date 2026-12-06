@@ -1,0 +1,72 @@
+/* Global tokens and base. Owned by subagent D2 (may extend; must keep every token below). */
+@import '@fontsource/fredoka/500.css';
+@import '@fontsource/fredoka/600.css';
+@import '@fontsource/nunito/400.css';
+@import '@fontsource/nunito/700.css';
+@import '@fontsource/nunito/800.css';
+
+:root {
+  --sky-top: #cfe8ff;
+  --sky-bottom: #fff4e0;
+  --grass: #7cb342;
+  --honey: #e6a145;
+  --honey-dark: #c9832a;
+  --card: #fff8ec;
+  --wood: #d4a373;
+  --wood-dark: #a9774a;
+  --cork: #c79a6b;
+  --solved: #4caf50;
+  --conflict: #f59e0b;
+  --pending: #a8a29e;
+  --ink: #4a3b2c;
+  --ink-soft: #7a6652;
+  --font-head: 'Fredoka', system-ui, sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+  --radius: 16px;
+  --shadow: 0 6px 18px rgba(90, 60, 30, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: linear-gradient(180deg, var(--bg-top, var(--sky-top)), var(--bg-bottom, var(--sky-bottom)));
+  transition: background 0.6s ease;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+button {
+  font-family: var(--font-body);
+}
+
+.fade-hud {
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+:focus-visible {
+  outline: 3px solid var(--honey);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.no-webgl { position: fixed; left: 50%; top: 40%; transform: translateX(-50%); max-width: 420px; padding: 16px 20px; background: var(--card); border: 2px solid var(--wood); border-radius: var(--radius); box-shadow: var(--shadow); text-align: center; z-index: 5; }
